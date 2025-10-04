@@ -5,3 +5,7 @@ function multiply(x, y) {
 // Example usage
 let prod = multiply(4, 7);
 console.log(prod);
+
+let b=2020;
+let a=3030;
+console.log(a+b);
