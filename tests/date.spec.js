@@ -6,7 +6,6 @@ await page.locator("//div[@class='air-datepicker -inline-']//child::nav//child::
 const date =  page.locator("//div[@class='air-datepicker--content']//descendant::div[text()='16']")
 const datecontent = await date.innerText();
 console.log(datecontent);
-await page.locator("")
 })
 
 
